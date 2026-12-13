@@ -1,7 +1,3 @@
-# Windows-Forms-Projects
-A collection of Windows Forms projects built using C#.
-
-
 # Windows Forms Projects
 
 A collection of simple C# Windows Forms projects created for learning and practicing Windows Forms development.
